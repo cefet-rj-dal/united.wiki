@@ -1,5 +1,3 @@
-# dal-events
-
 ## Description and Content
 
 Repository for organizing datasets used for developing and testing methods for time series events detection. The repository will preferably consist of datasets with labels to assist in evaluating the performance of the methods applied in the experiments. Although it is possible to use it through files, it is recommended to follow the guidance in the next section for use through this R package.
