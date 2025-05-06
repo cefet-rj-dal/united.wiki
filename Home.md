@@ -66,4 +66,4 @@ List of series already available for loading through the package. For each serie
 ### Complete original files and ETL process
 
 
-Another way to use series from this data repository is through files available in https://github.com/cefet-rj-dal/dal-event-etl. Each dataset is organized in a separate directory with documentation about its origin, data files (when available) and R Script for its load. To use the series from the files, the repository must be cloned and the usage examples reproduced from the `original_datasets` directory.
+Another way to use series from this data repository is through files available in `original_datasets` directory. Each dataset is organized in a separate directory with documentation about its origin, data files (when available) and R Script for its load. To use the series from the files, the repository must be cloned.
