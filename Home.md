@@ -1,6 +1,6 @@
 ## Description and Content
 
-Repository for organizing datasets used for developing and testing methods for time series events detection. The repository will preferably consist of datasets with labels to assist in evaluating the performance of the methods applied in the experiments. Although it is possible to use it through files, it is recommended to follow the guidance in the next section for use through this R package.
+The Unified Event Detection Dataset (UEDD), powered by DAL, is a curated repository of datasets for the development and evaluation of time series event detection methods. It primarily includes labeled datasets, enabling consistent benchmarking and performance assessment across experiments. While the datasets can be accessed via raw files, it is recommended to use them through this R package, following the usage guidelines provided in the next section.
 
 
 | Dataset | Labels  | Number of series | Content | Files and Code / Documentation | Origin URL |
