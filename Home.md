@@ -1,6 +1,6 @@
 ## Description and Content
 
-The Unified Event Detection Dataset (UEDD), powered by DAL, is a curated repository of datasets for the development and evaluation of time series event detection methods. It primarily includes labeled datasets, enabling consistent benchmarking and performance assessment across experiments. While the datasets can be accessed via raw files, it is recommended to use them through this R package, following the usage guidelines provided in the next section.
+The Unified Time Series Event Detection (UniTED), powered by DAL, is a curated repository of datasets for the development and evaluation of time series event detection methods. It primarily includes labeled datasets, enabling consistent benchmarking and performance assessment across experiments. While the datasets can be accessed via raw files, it is recommended to use them through this R package, following the usage guidelines provided in the next section.
 
 
 | Dataset | Labels  | Number of series | Content | Origin URL |
@@ -16,13 +16,13 @@ The Unified Event Detection Dataset (UEDD), powered by DAL, is a curated reposit
 
 ## Usage Example
 
-The following usage example describes installing the package `uedd` and loading a series. This is the easiest and most recommended way to use the series contained in this repository.
+The following usage example describes installing the package `united` and loading a series. This is the easiest and most recommended way to use the series contained in this repository.
 
 ```
 #Install package
 timeout <- options()$timeout
 options(timeout=1200)
-devtools::install_github("cefet-rj-dal/uedd", upgrade="never")
+devtools::install_github("cefet-rj-dal/united", upgrade="never")
 options(timeout=timeout)
 
 #Load a series
@@ -34,7 +34,7 @@ summary(series)
 plot(as.ts(series))
 ```
 
-Other use examples: [UEDD Examples](https://github.com/cefet-rj-dal/uedd/tree/main/examples/)
+Other use examples: [UniTED Examples](https://github.com/cefet-rj-dal/united/tree/main/examples/)
 
 ### Series available in the package
 
