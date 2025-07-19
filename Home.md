@@ -1,6 +1,6 @@
 ## Description and Content
 
-The Unified Time Series Event Detection (UniTED), powered by DAL, is a curated repository of datasets for the development and evaluation of time series event detection methods. It primarily includes labeled datasets, enabling consistent benchmarking and performance assessment across experiments. While the datasets can be accessed via raw files, it is recommended to use them through this R package, following the usage guidelines provided in the next section.
+The UniTED: A Unified Time Series Event Detection Repository (UniTED), powered by DAL, is a curated repository of datasets for the development and evaluation of time series event detection methods. It primarily includes labeled datasets, enabling consistent benchmarking and performance assessment across experiments. While the datasets can be accessed via raw files, it is recommended to use them through this R package, following the usage guidelines provided in the next section.
 
 
 | Dataset | Labels  | Number of series | Content | Origin URL |
